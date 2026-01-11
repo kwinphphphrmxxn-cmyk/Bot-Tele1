@@ -1,0 +1,11 @@
+{
+  "name": "telegram-gift-catcher",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "telegram": "^2.22.2",
+    "got-scraping": "^3.2.14",
+    "express": "^4.18.2"
+  }
+}
